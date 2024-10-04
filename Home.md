@@ -1,8 +1,8 @@
 # Welcome to the typescript server wiki!
 
 There are currently 2 open branches:
-1. [basic ts server](https://github.com/Danlif1/basic-ts-server/wiki/Home#basic-ts-server)
-2. [advanced ts server](https://github.com/Danlif1/basic-ts-server/wiki/Home#advanced-ts-server)
+1. [basic ts server](https://github.com/Danlif1/basic-ts-server/wiki#basic-ts-server)
+2. [advanced ts server](https://github.com/Danlif1/basic-ts-server/wiki#advanced-ts-server)
 
 ## Basic ts server
 The basic ts server holds the barebones of a typescript web server, <br/>
